@@ -1,6 +1,7 @@
 # HeritageOS
 
-**Discover Ethiopia Through AI** — a Flutter app for exploring Ethiopian heritage sites, museums, and artifacts through guided tours, QR-scannable exhibits, audio narration, an AI cultural guide, and AR previews.
+**Discover Ethiopia Through AI
+A Flutter app for exploring Ethiopian heritage sites, museums, and artifacts through guided tours, QR-scannable exhibits, audio narration, an AI cultural guide, and AR previews.
 
 [![Flutter](https://img.shields.io/badge/Flutter-3.44+-02569B?logo=flutter&logoColor=white)](https://flutter.dev)
 [![Dart](https://img.shields.io/badge/Dart-3.12+-0175C2?logo=dart&logoColor=white)](https://dart.dev)
@@ -25,7 +26,6 @@
 - [Contributing](#contributing)
 - [License](#license)
 
----
 
 ## About
 
